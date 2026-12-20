@@ -2,311 +2,316 @@
 <html lang="pt-br">
 <head>
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width initial-scale=1.0">
-    <title>Construita</title>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700&family=Open+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Construita | Segurança contra incêndio</title>
+    <meta name="description" content="Instalação e manutenção de sistemas de prevenção e combate a incêndio em Belo Horizonte e região.">
+    <meta name="theme-color" content="#00161c">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
     <link href="src/css/reset.css" rel="stylesheet">
     <link href="src/css/base.css" rel="stylesheet">
     <link href="src/css/header.css" rel="stylesheet">
     <link href="src/css/banner.css" rel="stylesheet">
+    <link href="src/css/sobre.css" rel="stylesheet">
     <link href="src/css/services.css" rel="stylesheet">
     <link href="src/css/clientes.css" rel="stylesheet">
-    <link href="src/css/sobre.css" rel="stylesheet">
     <link href="src/css/galeria.css" rel="stylesheet">
+    <link href="src/css/destaques.css" rel="stylesheet">
+    <link href="src/css/duvidas.css" rel="stylesheet">
     <link href="src/css/contato.css" rel="stylesheet">
-    <link href="src/css/institucional.css" rel="stylesheet">
+    <link href="src/css/barra.css" rel="stylesheet">
     <link href="src/css/footer.css" rel="stylesheet">
-    <link rel="icon" href="src/svg/extintor_preto.svg" type="image/gif" sizes="16x16">
+    <link rel="icon" href="src/svg/extintor_preto.svg" type="image/svg+xml">
 </head>
 
-<body class="container" >
+<body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
     <header class="header">
-        <button type="button" class="header__menu" aria-label="Menu"></button>
-        <h1 class="header__title"><a href="#">CONSTRUITA</a></h1>
-        <nav class="header__navegacao">
-            <ul class="header__link">
-                <li class="header__link-item header__link-sobre"><a href="#about">Sobre</a></li>
-                <li class="header__link-item header__link-servicos"><a href="#servicos">Serviços</a></li>
-                <li class="header__link-item header__link-clientes"><a href="#clientes">Clientes</a></li>
-                <li class="header__link-item header__link-galeria"><a href="#galeria">Galeria</a></li>
-                <li class="header__link-item header__link-contato"><a href="#contato">Contato</a></li>
-            </ul>
-        </nav>
+        <div class="header__conteudo container">
+            <a class="header__marca" href="#">CONSTRUITA</a>
+            <button type="button" class="header__menu" aria-label="Menu" aria-expanded="false" aria-controls="navegacao">
+                <span class="header__menu-icone"></span>
+            </button>
+            <nav class="header__navegacao" id="navegacao" aria-label="Principal">
+                <ul class="header__lista">
+                    <li><a class="header__link" href="#servicos">Serviços</a></li>
+                    <li><a class="header__link" href="#sobre">Sobre</a></li>
+                    <li><a class="header__link" href="#galeria">Galeria</a></li>
+                    <li><a class="header__link" href="#clientes">Clientes</a></li>
+                    <li><a class="header__link" href="#contato">Contato</a></li>
+                </ul>
+                <a class="botao botao--primario header__botao" href="mailto:construita.prevenir@yahoo.com.br?subject=Or%C3%A7amento">Peça um orçamento</a>
+            </nav>
+        </div>
     </header>
 
-    <section class="banner">
-        <div class="banner__img"></div>
-        <p class="banner__text">
-            Instalação e manutenção de sistemas de prevenção e combate à incêndio
-        </p>
-        <button class="banner__button">
-            <a href="mailto:construita.prevenir@yahoo.com.br?subject=Orçamento">Peça um orçamento</a>
-        </button>
-    </section>
-
-    <section id="about" class="about">
-        <h2 class="about__title">Sobre a Construita</h2>
-        <div class="about__img"></div>
-    
-        <p class="about__text about__text-first">
-            Somos uma empresa especializada em instalação e manutenção de sistemas de prevenção e combate à incêndio, há mais de 20 anos no mercado atendendo com agilidade e eficiência negócios de diferentes portes e segmentos em Belo Horizonte e região.
-        </p>
-        <p class="about__text about__text-second">
-            Nossos produtos e serviços seguem rigorosamente as NBR’s e as normas do Corpo de Bombeiros e prezamos pelo comprometimento, responsabilidade e respeito aos nossos clientes.
-        </p>
-    </section>
-
-    <section id="servicos"  class="servicos">
-        <h2 class="servicos__title">Serviços</h2>
-        
-        <div class="servicos__content">
-            <div class="servicos__pasta__svg"></div>
-            <p class="servicos__content__text">Criação de projetos de segurança</p>
-        </div>
-
-        <h3 class="servicos__instalacao">Instalações</h3>
-
-        <section class="servicos__instalacao__content">
-            <div class="servicos__content">
-                <div class="servicos__sinalizacao__svg"></div>
-                <p class="servicos__content__text">Sinalização de emergência</p>
-            </div>
-
-            <div class="servicos__content">
-                <div class="servicos__hidraulico__svg"></div>
-                <p class="servicos__content__text">Sistema hidráulico</p>
-            </div>
-                
-            <div class="servicos__content">
-                <div class="servicos__eletrico__svg"></div>
-                <p class="servicos__content__text">Sistema elétrico</p>
-            </div>
-    
-            <div class="servicos__content">
-                <div class="servicos__extintores__svg"></div>
-                <p class="servicos__content__text">Extintores</p>
+    <main id="conteudo">
+        <section class="banner">
+            <div class="banner__conteudo container">
+                <div class="banner__texto">
+                    <img class="banner__icone" src="src/svg/extintor.svg" alt="">
+                    <h1 class="banner__titulo">Instalação e manutenção de sistemas de prevenção e combate a incêndio</h1>
+                    <p class="banner__apoio">Há mais de 20 anos atendendo negócios de diferentes portes em Belo Horizonte e região.</p>
+                    <div class="banner__acoes">
+                        <a class="botao botao--primario banner__botao" href="mailto:construita.prevenir@yahoo.com.br?subject=Or%C3%A7amento">Peça um orçamento</a>
+                        <a class="banner__telefone" href="tel:+5537991925720">ou ligue (37) 99192-5720</a>
+                    </div>
+                </div>
+                <img class="banner__img" src="src/images/banner.jpg" width="572" height="380" alt="Quatro extintores de incêndio vermelhos na parede" fetchpriority="high">
             </div>
         </section>
-    </section>
 
-    <section id="clientes" class="clientes">
-        <h2 class="clientes__title">Clientes</h2>
+        <ul class="destaques container" aria-label="Por que a Construita">
+            <li class="destaques__item"><strong>Mais de 20 anos</strong> de mercado</li>
+            <li class="destaques__item"><strong>NBRs e Corpo de Bombeiros:</strong> normas seguidas com rigor</li>
+            <li class="destaques__item"><strong>Belo Horizonte</strong> e região</li>
+        </ul>
 
-        <div class="clientes__img">
-            <div class="clientes__img__item-agua-viva clientes__img__item">
-                <a class="clientes__img__link" href="http://aguamineralviva.com.br/amv2016/" target="_blank" rel="noopener noreferrer">
-                    <img src="./src/images/clientes/logo-agua-viva.png" 
-                    class="clientes__img-agua-viva">
-                </a>
+        <section id="servicos" class="servicos secao">
+            <div class="container">
+                <h2 class="titulo">Serviços</h2>
+                <p class="subtitulo">Projeto, instalação e manutenção de sistemas de prevenção e combate a incêndio.</p>
+                <ul class="servicos__lista servicos__lista--projetos">
+                    <li class="servicos__item">
+                        <img class="servicos__icone" src="src/svg/pasta.svg" alt="">
+                        <span>Criação de projetos de segurança</span>
+                    </li>
+                </ul>
+                <h3 class="servicos__subtitulo">Instalações</h3>
+                <ul class="servicos__lista">
+                    <li class="servicos__item">
+                        <img class="servicos__icone" src="src/svg/placa.svg" alt="">
+                        <span>Sinalização de emergência</span>
+                    </li>
+                    <li class="servicos__item">
+                        <img class="servicos__icone" src="src/svg/hidrante.svg" alt="">
+                        <span>Sistema hidráulico</span>
+                    </li>
+                    <li class="servicos__item">
+                        <img class="servicos__icone" src="src/svg/lampada.svg" alt="">
+                        <span>Sistema elétrico</span>
+                    </li>
+                    <li class="servicos__item">
+                        <img class="servicos__icone" src="src/svg/extintor_preto.svg" alt="">
+                        <span>Extintores</span>
+                    </li>
+                </ul>
+                <p class="servicos__acao"><a class="botao botao--primario" href="mailto:construita.prevenir@yahoo.com.br?subject=Or%C3%A7amento">Peça um orçamento</a></p>
             </div>
+        </section>
 
-            <div class="clientes__img__item-granja-gloria clientes__img__item">
-                <a class="clientes__img__link" href="https://www.granjagloria.com.br/" target="_blank" rel="noopener noreferrer">
-                    <img src="./src/images/clientes/logo-granja-gloria.webp">
-                </a>
-            </div>
-
-            <div class="clientes__img__item-intercast clientes__img__item">
-                <a class="clientes__img__link" href="https://www.intercast.com.br/" target="_blank" rel="noopener noreferrer">
-                    <img src="./src/images/clientes/logo-intercast.png" 
-                    class="clientes__img-intercast"> 
-                </a>
-            </div>
-    
-            <div class="clientes__img__item-mineirao clientes__img__item">
-                <a class="clientes__img__link" href="https://www.mineiraoatacarejo.com.br/" target="_blank" rel="noopener noreferrer">
-                    <img src="./src/images/clientes/logo-minerao.webp" 
-                    class="clientes__img-minerao"> 
-                </a>
-            </div>
-
-            <div class="clientes__img__item-epa clientes__img__item">
-                <a class="clientes__img__link" href="https://www.epa.com.br/" target="_blank" rel="noopener noreferrer">
-                    <img src="./src/images/clientes/logo-epa.png" 
-                    class="clientes__img-epa"> 
-                </a>
-            </div>
-
-            <div class="clientes__img__item-dma clientes__img__item">
-                <a class="clientes__img__link" href="https://grupodma.com.br/" target="_blank" rel="noopener noreferrer">
-                    <img src="./src/images/clientes/logo-dma.png" 
-                    class="clientes__img-dma"> 
-                </a>
-            </div>
-
-            <div class="clientes__img__item-tropical-tenis-club clientes__img__item">
-                <a class="clientes__img__link" href="https://www.tropicaltenisclube.com.br/" target="_blank" rel="noopener noreferrer">
-                    <img src="./src/images/clientes/logo-tropical-tenis-club.png" 
-                    class="clientes__img-tropical-tenis-club"> 
-                </a>
-            </div>
-
-            <div class="clientes__img__item-colegio-santana clientes__img__item">
-                <a class="clientes__img__link" href="https://www.colsantana.com.br/Site/index.aspx">
-                    <img src="./src/images/clientes/logo-colegio-santana.png" 
-                    class="clientes__img-colegio-santana"> 
-                </a>
-            </div>
-
-            <div class="clientes__img__item-itambe clientes__img__item">
-                <a class="clientes__img__link" href="https://www.itambe.com.br/" target="_blank" rel="noopener noreferrer">
-                    <img src="./src/images/clientes/logo-itambe.png" 
-                    class="clientes__img-itambe"> 
-                </a>
-            </div>
-            <div class="clientes__img__item-santanense clientes__img__item">
-                <a class="clientes__img__link" href="https://www.santanense.com.br/" target="_blank" rel="noopener noreferrer">
-                    <img src="./src/images/clientes/logo-santanense.png" 
-                    class="clientes__img-santanense"> 
-                </a>
-            </div>
-            <div class="clientes__img__item-patence clientes__img__item">
-                <a class="clientes__img__link" href="https://patense.com.br/" target="_blank" rel="noopener noreferrer">
-                    <img src="./src/images/clientes/logo-patence.png" 
-                    class="clientes__img-patence"> 
-                </a>
-            </div>
-            <div class="clientes__img__item-incomfral clientes__img__item">
-                <a class="clientes__img__link" href="http://www.incomfral.com.br/" target="_blank" rel="noopener noreferrer">
-                    <img src="./src/images/clientes/logo-incomfral.png" 
-                    class="clientes__img-incomfral"> 
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <section id="galeria" class="galeria">
-        <h2 class="galeria__titulo">galeria</h2>
-        <div class="galeria__slideshow-container">
-            <a class="galeria__slideshow__prev" onclick="galeriaPlusSlides(-1)">&#10094;</a>
-            <div class="galeria__slideshow__mySlides galeria__slideshow__fade">
-                <img class="galeria__img" src="src/images/galeria/img1.jpg" onclick="openModal(); modalCurrentSlide(1)">
-                <img class="galeria__img" src="src/images/galeria/img2.jpg" onclick="openModal(); modalCurrentSlide(2)">
-                <img class="galeria__img" src="src/images/galeria/img3.jpg" onclick="openModal(); modalCurrentSlide(3)">
-            </div>
-            <div class="galeria__slideshow__mySlides galeria__slideshow__fade">
-                <img class="galeria__img" src="src/images/galeria/img4.jpg" onclick="openModal(); modalCurrentSlide(4)">
-                <img class="galeria__img" src="src/images/galeria/img5.jpg" onclick="openModal(); modalCurrentSlide(5)">
-                <img class="galeria__img" src="src/images/galeria/img6.jpg" onclick="openModal(); modalCurrentSlide(6)">
-            </div>
-            <div class="galeria__slideshow__mySlides galeria__slideshow__fade">
-                <img class="galeria__img" src="src/images/galeria/img7.jpg" onclick="openModal(); modalCurrentSlide(7)">
-                <img class="galeria__img" src="src/images/galeria/img8.jpg" onclick="openModal(); modalCurrentSlide(8)">
-                <img class="galeria__img" src="src/images/galeria/img9.jpg" onclick="openModal(); modalCurrentSlide(9)">
-            </div>
-            <a class="galeria__slideshow__next" onclick="galeriaPlusSlides(1)">&#10095;</a>
-        </div>
-        <br>
-        
-        <div style="text-align:center">
-            <span class="galeria__dot" onclick="galeriaCurrentSlide(1)"></span>
-            <span class="galeria__dot" onclick="galeriaCurrentSlide(2)"></span>
-            <span class="galeria__dot" onclick="galeriaCurrentSlide(3)"></span>
-        </div>
-
-        <!-- The Modal/Lightbox -->
-        <div id="myModal" class="modal">
-            <span class="close cursor" onclick="closeModal()">&times;</span>
-            <div class="modal-content">
-                <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-
-                <div class="mySlides">
-                    <div class="numbertext">1 / 9</div>
-                    <img class="galeria__img-modal" src="src/images/galeria/img1_grande.jpg" style="width:90vh">
+        <section id="sobre" class="sobre secao">
+            <h2 class="titulo">Sobre a Construita</h2>
+            <div class="sobre__conteudo container">
+                <img class="sobre__img" src="src/images/imagem-sobre.jpg" width="443" height="280" alt="Dois técnicos de capacete analisam um projeto em uma obra" loading="lazy">
+                <div class="sobre__texto">
+                    <p>Somos uma empresa especializada em instalação e manutenção de sistemas de prevenção e combate a incêndio, há mais de 20 anos no mercado, atendendo com agilidade e eficiência negócios de diferentes portes e segmentos em Belo Horizonte e região.</p>
+                    <p>Nossos produtos e serviços seguem rigorosamente as NBRs e as normas do Corpo de Bombeiros, e prezamos pelo comprometimento, responsabilidade e respeito aos nossos clientes.</p>
+                    <p><a class="botao botao--contorno" href="mailto:construita.prevenir@yahoo.com.br?subject=Or%C3%A7amento">Peça um orçamento</a></p>
                 </div>
-            
-                <div class="mySlides">
-                    <div class="numbertext">2 / 9</div>
-                    <img class="galeria__img-modal" src="src/images/galeria/img2_grande.jpg" style="width:90vh">
-                </div>
-            
-                <div class="mySlides">
-                    <div class="numbertext">3 / 9</div>
-                    <img class="galeria__img-modal" src="src/images/galeria/img3_grande.jpg" style="width:90vh">
-                </div>
-            
-                <div class="mySlides">
-                    <div class="numbertext">4 / 9</div>
-                    <img class="galeria__img-modal" src="src/images/galeria/img4_grande.jpg" style="width:90vh">
-                </div>
-            
-                <div class="mySlides">
-                    <div class="numbertext">5 / 9</div>
-                    <img class="galeria__img-modal" src="src/images/galeria/img5_grande.jpg" style="width:90vh">
-                </div>
-            
-                <div class="mySlides">
-                    <div class="numbertext">6 / 9</div>
-                    <img class="galeria__img-modal" src="src/images/galeria/img6_grande.jpg" style="width:90vh">
-                </div>
-                <div class="mySlides">
-                    <div class="numbertext">7 / 9</div>
-                    <img class="galeria__img-modal" src="src/images/galeria/img7_grande.jpg" style="width:90vh">
-                </div>
-            
-                <div class="mySlides">
-                    <div class="numbertext">8 / 9</div>
-                    <img class="galeria__img-modal" src="src/images/galeria/img8_grande.jpg" style="width:90vh">
-                </div>
-            
-                <div class="mySlides">
-                    <div class="numbertext">9 / 9</div>
-                    <img class="galeria__img-modal" src="src/images/galeria/img9_grande.jpg" style="width:90vh">
-                </div>
-                
-                <a class="next" onclick="plusSlides(1)">&#10095;</a>
             </div>
-        </div>
+        </section>
 
+        <section id="galeria" class="galeria secao">
+            <div class="container">
+                <h2 class="titulo">Galeria</h2>
+                <div class="galeria__carrossel">
+                    <button type="button" class="galeria__seta galeria__seta--anterior" aria-label="Fotos anteriores">&#10094;</button>
+                    <ul class="galeria__lista" tabindex="0" aria-label="Fotos">
+                <li class="galeria__item">
+                    <button type="button" class="galeria__botao" aria-label="Ampliar foto: Dois extintores sob placa de sinalização">
+                        <img class="galeria__img" src="src/images/galeria/img1_grande.jpg" srcset="src/images/galeria/img1.jpg 200w, src/images/galeria/img1_grande.jpg 800w" sizes="(min-width: 768px) 33vw, 85vw" width="800" height="800" alt="Dois extintores sob placa de sinalização" loading="lazy">
+                    </button>
+                </li>
+                <li class="galeria__item">
+                    <button type="button" class="galeria__botao" aria-label="Ampliar foto: Registro de hidrante vermelho em parede amarela">
+                        <img class="galeria__img" src="src/images/galeria/img2_grande.jpg" srcset="src/images/galeria/img2.jpg 200w, src/images/galeria/img2_grande.jpg 800w" sizes="(min-width: 768px) 33vw, 85vw" width="800" height="800" alt="Registro de hidrante vermelho em parede amarela" loading="lazy">
+                    </button>
+                </li>
+                <li class="galeria__item">
+                    <button type="button" class="galeria__botao" aria-label="Ampliar foto: Placa de identificação de escada e pavimento">
+                        <img class="galeria__img" src="src/images/galeria/img3_grande.jpg" srcset="src/images/galeria/img3.jpg 200w, src/images/galeria/img3_grande.jpg 800w" sizes="(min-width: 768px) 33vw, 85vw" width="800" height="800" alt="Placa de identificação de escada e pavimento" loading="lazy">
+                    </button>
+                </li>
+                <li class="galeria__item">
+                    <button type="button" class="galeria__botao" aria-label="Ampliar foto: Abrigos de hidrante vermelhos em parede amarela">
+                        <img class="galeria__img" src="src/images/galeria/img4_grande.jpg" srcset="src/images/galeria/img4.jpg 200w, src/images/galeria/img4_grande.jpg 800w" sizes="(min-width: 768px) 33vw, 85vw" width="800" height="800" alt="Abrigos de hidrante vermelhos em parede amarela" loading="lazy">
+                    </button>
+                </li>
+                <li class="galeria__item">
+                    <button type="button" class="galeria__botao" aria-label="Ampliar foto: Escada de madeira com fitas antiderrapantes">
+                        <img class="galeria__img" src="src/images/galeria/img5_grande.jpg" srcset="src/images/galeria/img5.jpg 200w, src/images/galeria/img5_grande.jpg 800w" sizes="(min-width: 768px) 33vw, 85vw" width="800" height="800" alt="Escada de madeira com fitas antiderrapantes" loading="lazy">
+                    </button>
+                </li>
+                <li class="galeria__item">
+                    <button type="button" class="galeria__botao" aria-label="Ampliar foto: Escada externa com corrimão metálico">
+                        <img class="galeria__img" src="src/images/galeria/img6_grande.jpg" srcset="src/images/galeria/img6.jpg 200w, src/images/galeria/img6_grande.jpg 800w" sizes="(min-width: 768px) 33vw, 85vw" width="800" height="800" alt="Escada externa com corrimão metálico" loading="lazy">
+                    </button>
+                </li>
+                <li class="galeria__item">
+                    <button type="button" class="galeria__botao" aria-label="Ampliar foto: Acionador manual de alarme de incêndio">
+                        <img class="galeria__img" src="src/images/galeria/img7_grande.jpg" srcset="src/images/galeria/img7.jpg 200w, src/images/galeria/img7_grande.jpg 800w" sizes="(min-width: 768px) 33vw, 85vw" width="800" height="800" alt="Acionador manual de alarme de incêndio" loading="lazy">
+                    </button>
+                </li>
+                <li class="galeria__item">
+                    <button type="button" class="galeria__botao" aria-label="Ampliar foto: Escada de concreto com faixas antiderrapantes">
+                        <img class="galeria__img" src="src/images/galeria/img8_grande.jpg" srcset="src/images/galeria/img8.jpg 200w, src/images/galeria/img8_grande.jpg 800w" sizes="(min-width: 768px) 33vw, 85vw" width="800" height="800" alt="Escada de concreto com faixas antiderrapantes" loading="lazy">
+                    </button>
+                </li>
+                <li class="galeria__item">
+                    <button type="button" class="galeria__botao" aria-label="Ampliar foto: Placa verde de saída de emergência">
+                        <img class="galeria__img" src="src/images/galeria/img9_grande.jpg" srcset="src/images/galeria/img9.jpg 200w, src/images/galeria/img9_grande.jpg 800w" sizes="(min-width: 768px) 33vw, 85vw" width="800" height="800" alt="Placa verde de saída de emergência" loading="lazy">
+                    </button>
+                </li>
+                    </ul>
+                    <button type="button" class="galeria__seta galeria__seta--proxima" aria-label="Próximas fotos">&#10095;</button>
+                </div>
+                <div class="galeria__pontos"></div>
+            </div>
+        </section>
 
-        <div class="galeria__linha">
-    </section>
+        <section id="clientes" class="clientes secao">
+            <div class="container">
+                <h2 class="titulo">Clientes</h2>
+                <p class="subtitulo">Negócios de diferentes portes e segmentos em Belo Horizonte e região.</p>
+                <ul class="clientes__lista">
+                <li class="clientes__item">
+                    <a class="clientes__link" href="http://aguamineralviva.com.br/amv2016/" target="_blank" rel="noopener noreferrer">
+                        <img class="clientes__logo" src="src/images/clientes/logo-agua-viva.png" alt="Água Mineral Viva" loading="lazy">
+                    </a>
+                </li>
+                <li class="clientes__item">
+                    <a class="clientes__link" href="https://www.granjagloria.com.br/" target="_blank" rel="noopener noreferrer">
+                        <img class="clientes__logo" src="src/images/clientes/logo-granja-gloria.webp" alt="Granja Glória Hotel" loading="lazy">
+                    </a>
+                </li>
+                <li class="clientes__item">
+                    <a class="clientes__link" href="https://www.tropicaltenisclube.com.br/" target="_blank" rel="noopener noreferrer">
+                        <img class="clientes__logo" src="src/images/clientes/logo-tropical-tenis-club.png" alt="Tropical Tênis Clube" loading="lazy">
+                    </a>
+                </li>
+                <li class="clientes__item">
+                    <a class="clientes__link" href="https://www.colsantana.com.br/Site/index.aspx" target="_blank" rel="noopener noreferrer">
+                        <img class="clientes__logo" src="src/images/clientes/logo-colegio-santana.png" alt="Colégio Sant'Ana" loading="lazy">
+                    </a>
+                </li>
+                <li class="clientes__item">
+                    <a class="clientes__link" href="https://www.mineiraoatacarejo.com.br/" target="_blank" rel="noopener noreferrer">
+                        <img class="clientes__logo" src="src/images/clientes/logo-minerao.webp" alt="Mineirão Atacarejo" loading="lazy">
+                    </a>
+                </li>
+                <li class="clientes__item">
+                    <a class="clientes__link" href="https://www.epa.com.br/" target="_blank" rel="noopener noreferrer">
+                        <img class="clientes__logo" src="src/images/clientes/logo-epa.png" alt="EPA" loading="lazy">
+                    </a>
+                </li>
+                <li class="clientes__item">
+                    <a class="clientes__link" href="https://grupodma.com.br/" target="_blank" rel="noopener noreferrer">
+                        <img class="clientes__logo" src="src/images/clientes/logo-dma.png" alt="DMA Distribuidora" loading="lazy">
+                    </a>
+                </li>
+                <li class="clientes__item">
+                    <a class="clientes__link" href="https://www.itambe.com.br/" target="_blank" rel="noopener noreferrer">
+                        <img class="clientes__logo" src="src/images/clientes/logo-itambe.png" alt="Itambé" loading="lazy">
+                    </a>
+                </li>
+                <li class="clientes__item">
+                    <a class="clientes__link" href="https://patense.com.br/" target="_blank" rel="noopener noreferrer">
+                        <img class="clientes__logo" src="src/images/clientes/logo-patence.png" alt="Patense" loading="lazy">
+                    </a>
+                </li>
+                <li class="clientes__item">
+                    <a class="clientes__link" href="https://www.santanense.com.br/" target="_blank" rel="noopener noreferrer">
+                        <img class="clientes__logo" src="src/images/clientes/logo-santanense.png" alt="Santanense" loading="lazy">
+                    </a>
+                </li>
+                <li class="clientes__item">
+                    <a class="clientes__link" href="http://www.incomfral.com.br/" target="_blank" rel="noopener noreferrer">
+                        <img class="clientes__logo" src="src/images/clientes/logo-incomfral.png" alt="Incomfral" loading="lazy">
+                    </a>
+                </li>
+                <li class="clientes__item">
+                    <a class="clientes__link" href="https://www.intercast.com.br/" target="_blank" rel="noopener noreferrer">
+                        <img class="clientes__logo" src="src/images/clientes/logo-intercast.png" alt="Intercast" loading="lazy">
+                    </a>
+                </li>
+                </ul>
+            </div>
+        </section>
 
+        <section id="duvidas" class="duvidas secao">
+            <div class="container">
+                <h2 class="titulo">Dúvidas frequentes</h2>
+                <div class="duvidas__lista">
+                    <details class="duvidas__item">
+                        <summary class="duvidas__pergunta">Vocês atendem a minha região?</summary>
+                        <p class="duvidas__resposta">Atendemos Belo Horizonte e região. Se a sua empresa fica em outra cidade, fale com a gente pelo telefone ou e-mail.</p>
+                    </details>
+                    <details class="duvidas__item">
+                        <summary class="duvidas__pergunta">O serviço segue as normas do Corpo de Bombeiros?</summary>
+                        <p class="duvidas__resposta">Sim. Nossos produtos e serviços seguem rigorosamente as NBRs e as normas do Corpo de Bombeiros.</p>
+                    </details>
+                    <details class="duvidas__item">
+                        <summary class="duvidas__pergunta">Vocês fazem só a instalação ou também a manutenção?</summary>
+                        <p class="duvidas__resposta">Fazemos as duas, além da criação de projetos de segurança.</p>
+                    </details>
+                    <details class="duvidas__item">
+                        <summary class="duvidas__pergunta">Atendem empresas pequenas?</summary>
+                        <p class="duvidas__resposta">Sim. Atendemos negócios de diferentes portes e segmentos.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
 
-    <section id="contato" class="contato container">
-        <h2 class="contato__titulo">Contato</h2>
-        <p>Entre em contato com a gente</p>
-        <a href="mailto:construita.prevenir@yahoo.com.br" class="contato__botao botao">Entre em contato</a>
-    </section>
-    <section class="institucional container">
-        <div class="institucional__conteudo">
-            <div class="institucional__informacoes">
-
-                <address class="institucional__endereco">
-                    Rua Turfa, 266 </br>
-                    Padre Eustáquio,</br> 
-                    Itaúna - MG
+        <section id="contato" class="contato secao">
+            <div class="container">
+                <h2 class="titulo">Peça seu orçamento</h2>
+                <p class="subtitulo">Entre em contato com a gente por e-mail ou telefone.</p>
+                <div class="contato__acoes">
+                    <a class="botao botao--primario" href="mailto:construita.prevenir@yahoo.com.br?subject=Or%C3%A7amento">Pedir orçamento por e-mail</a>
+                    <a class="botao botao--contorno" href="tel:+5537991925720">Ligar: (37) 99192-5720</a>
+                </div>
+                <address class="contato__dados">
+                    <a class="contato__email" href="mailto:construita.prevenir@yahoo.com.br">construita.prevenir@yahoo.com.br</a>
+                    <p>Rua Turfa, 266, Padre Eustáquio, Itaúna - MG</p>
                 </address>
-                <article class="institucional__contato">
-                        </br>
-                        <a href="tel:+5537991925720" class="institucional__contato-telefone">
-                            (37) 99192-5720
-                        </a> 
-                        </br>
-                        ou 
-                        <a href="mailto:construita.previnir@yahoo.com.br" class="institucional__contato-email">
-                            construita.previnir@yahoo.com.br
-                        </a>
-                    </p>
-                </article>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
-    <footer class="footer container">
-        <nav class="footer__navegacao">
-            <h3 class="footer__title"><a href="#">CONSTRUITA</a></h3>
-            <ul class="footer__link">
-                <li class="footer__link"><a href="#about">Sobre</a></li>
-                <li class="footer__link"><a href="#servicos">Serviços</a></li>
-                <li class="footer__link"><a href="#clientes">Clientes</a></li>
-                <li class="footer__link footer__link-galeria"><a href="#galeria">Galeria</a></li>
-                <li class="footer__link"><a href="#contato">Contato</a></li>
-            </ul>
-        </nav>
-        <p class="footer__copyright">&copy; 2023 Empreiteira Construita | Desenvolvido por <a href="https://github.com/DevIgorsf">Igor Soares</a></p>
+    <footer class="footer">
+        <div class="footer__conteudo container">
+            <a class="footer__marca" href="#">CONSTRUITA</a>
+            <nav aria-label="Rodapé">
+                <ul class="footer__lista">
+                    <li><a class="footer__link" href="#servicos">Serviços</a></li>
+                    <li><a class="footer__link" href="#sobre">Sobre</a></li>
+                    <li><a class="footer__link" href="#galeria">Galeria</a></li>
+                    <li><a class="footer__link" href="#clientes">Clientes</a></li>
+                    <li><a class="footer__link" href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <p class="footer__copyright">&copy; 2026 Empreiteira Construita. Desenvolvido por <a href="https://github.com/DevIgorsf">Igor Soares</a></p>
+        </div>
     </footer>
+
+    <div class="barra">
+        <a class="botao barra__ligar" href="tel:+5537991925720">Ligar</a>
+        <a class="botao botao--primario" href="mailto:construita.prevenir@yahoo.com.br?subject=Or%C3%A7amento">Peça um orçamento</a>
+    </div>
+
+    <dialog class="modal" aria-label="Foto ampliada">
+        <figure class="modal__figura">
+            <img class="modal__img" src="data:," alt="">
+            <figcaption class="modal__legenda"><span class="modal__texto"></span><span class="modal__contador"></span></figcaption>
+        </figure>
+        <button type="button" class="modal__botao modal__botao--anterior" aria-label="Foto anterior">&#8592;</button>
+        <button type="button" class="modal__botao modal__botao--proxima" aria-label="Próxima foto">&#8594;</button>
+        <button type="button" class="modal__botao modal__botao--fechar" aria-label="Fechar">&times;</button>
+    </dialog>
+
     <script src="index.js"></script>
 </body>
 </html>

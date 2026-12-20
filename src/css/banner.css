@@ -1,91 +1,119 @@
 .banner {
+    background: var(--vermelho);
+    color: var(--branco);
+}
+
+.banner__conteudo {
+    padding-block: 3rem;
+    text-align: center;
+}
+
+.banner__icone {
+    margin: 0 auto 1.75rem;
+}
+
+.banner__titulo {
+    max-width: 22em;
+    margin: 0 auto 1rem;
+    font-family: var(--montserrat);
+    font-size: 1.75rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-wrap: balance;
+}
+
+.banner__apoio {
+    max-width: 30rem;
+    margin: 0 auto 2rem;
+    font-size: 1.125rem;
+}
+
+.banner__acoes {
+    display: grid;
+    justify-items: center;
+    gap: 0.75rem;
+}
+
+.banner__botao {
     width: 100%;
-    background: #E40505;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+    max-width: 22rem;
+    background: var(--branco);
+    border-color: var(--branco);
+    color: var(--vermelho-escuro);
+}
+
+.banner__botao:hover {
+    background: var(--fundo-foto);
+    border-color: var(--fundo-foto);
+}
+
+.banner__telefone {
+    padding-block: 0.5rem;
+    font-weight: 600;
+}
+
+.banner__telefone:hover {
+    text-decoration: underline;
 }
 
 .banner__img {
-    width: 75px;
-    height: 97px;
-    background: url("../svg/extintor.svg");
-    margin-top: 50px;
-    margin-bottom: 26px;
+    display: none;
 }
 
-.banner__text {
-    width: 297px;
-    color: #fff;
-    font-family: Montserrat;
-    font-weight: Bold;
-    font-size: 17px;
-    text-align: center;
-    margin-bottom: 34px;
-}
-  
-.banner__button {
-    background: #E40505;
-    width: 330px;
-    height: 50px;
-    border: 1px solid #F7F4F4;
-    border-radius: 10px;
-    text-align: center;
-    color: #fff;
-    font-family: Open Sans;
-    font-weight: Bold;
-    font-size: 15px;
-    transition-duration: 0.4s;
-    cursor: pointer;
-    margin-bottom: 70px;
-}
-
-@media screen and (min-width: 768px) {
-
+@media (min-width: 768px) {
     .banner {
-        width: 100%;
-        height: 420px;
-        background: #fff;
+        /* Mesmo tom do fundo da foto, para ela se fundir à página */
+        background: var(--fundo-foto);
+        color: var(--azul-escuro);
+    }
+
+    .banner__conteudo {
+        display: grid;
+        grid-template-columns: 1fr 1.1fr;
+        align-items: center;
+        gap: 2.5rem;
+        padding-block: 2.5rem;
+        text-align: left;
+    }
+
+    .banner__icone {
+        display: none;
+    }
+
+    .banner__titulo {
+        margin-inline: 0;
+        font-size: clamp(1.75rem, 3.4vw, 2.75rem);
+        line-height: 1.2;
+    }
+
+    .banner__apoio {
+        margin-inline: 0;
+        color: var(--cinza-escuro);
+    }
+
+    .banner__acoes {
         display: flex;
-        flex-direction: column;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.75rem 1.5rem;
+    }
+
+    .banner__botao {
+        width: auto;
+        background: var(--vermelho);
+        border-color: var(--vermelho);
+        color: var(--branco);
+    }
+
+    .banner__botao:hover {
+        background: var(--vermelho-escuro);
+        border-color: var(--vermelho-escuro);
     }
 
     .banner__img {
-        width: 572px;
-        height: 380px;
-        margin-top: 0px;
-        margin-bottom: 0px;
-        background-image: url("../images/banner.jpg");
-        background-repeat: no-repeat;
+        display: block;
+        width: 100%;
+        mask-image: linear-gradient(to right, transparent, #000 8%, #000 92%, transparent), linear-gradient(transparent, #000 8%, #000 92%, transparent);
+        mask-composite: intersect;
     }
-
-    .banner__text {
-        position: absolute;
-        top: 356px;
-        width: 90%;
-        color: #000;
-        background: transparent;
-    }
-      
-    .banner__button {
-        background: transparent;
-        border: 1px solid #000;
-        border-radius: 10px;
-        text-align: center;
-        color: #000;
-        cursor: pointer;
-        position: absolute;
-        top: 390px;
-    }
-
-    .banner__button:hover{
-        background: #fff;
-        font-size: 16px;
-        width: 340px;
-    }
-
-}
-
-@media screen and (min-width: 1024px) {
-
 }

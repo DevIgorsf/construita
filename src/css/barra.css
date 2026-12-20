@@ -1,0 +1,34 @@
+/* Barra fixa de contato, só no celular */
+.barra {
+    position: fixed;
+    inset: auto 0 0;
+    z-index: 5;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.75rem;
+    padding: 0.75rem 1.25rem calc(0.75rem + env(safe-area-inset-bottom));
+    background: var(--branco);
+    border-top: 1px solid var(--cinza-medio);
+    visibility: hidden;
+    transform: translateY(100%);
+    transition: transform 0.2s, visibility 0.2s;
+}
+
+.barra--visivel {
+    visibility: visible;
+    transform: none;
+}
+
+.barra .botao {
+    padding-inline: 1.25rem;
+}
+
+.barra__ligar {
+    color: var(--azul-escuro);
+}
+
+@media (min-width: 768px) {
+    .barra {
+        display: none;
+    }
+}

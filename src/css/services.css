@@ -1,119 +1,59 @@
-.servicos {
-    width: 100%;
-    height: 620px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    color: rgba(79,76,76,1);
+.servicos__subtitulo {
+    margin-block: 2.5rem 1.5rem;
+    font-family: var(--montserrat);
+    font-size: 1.1875rem;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
 }
 
-.servicos__title {
-    margin-top: 50px;
-    width: 280px;
-    font-weight: Bold;
-    text-align: left;
+.servicos__lista {
+    display: grid;
+    gap: 1rem;
+}
+
+.servicos__item {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid var(--cinza-medio);
+    border-radius: 10px;
     font-weight: 600;
-    font-size: 1.5rem;
-    font-family: var(--montserrat);
-    text-transform: uppercase;
-    margin-bottom: 36px;
-    font-size: 25px;
+    line-height: 1.4;
 }
 
-.servicos__content{
-    width: 80%;
-    align-items: center;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-evenly;
-    margin-bottom: 36px;
+.servicos__icone {
+    flex: none;
+    width: 3rem;
+    height: 3rem;
 }
 
-.servicos__content__text {
-    width: 199px;
-    left: 93px;
-    text-align: left;
-}
-  
-.servicos__instalacao {
-    width: 270px;
-    margin-bottom: 30px;
-    font-weight: Bold;
-    font-size: 19px;
-    text-align: left;
-    font-family: var(--montserrat);
-    text-transform: uppercase;
-    left: 93px;
-}
-
-.servicos__instalacao__content {
-    width: 100%;
-    display: flex;
-    align-items: center;
-    flex-direction: column;
-}
-
- 
-.servicos__hidraulico__svg {
-    width: 57px;
-    height: 53px;
-    background: url("../svg/hidrante.svg")
-}
-
-.servicos__eletrico__svg {
-    width: 57px;
-    height: 54px;
-    background: url("../svg/lampada.svg")
-}
-
-.servicos__sinalizacao__svg {
-    width: 57px;
-    height: 53px;
-    background: url("../svg/placa.svg")
-}
-
-.servicos__extintores__svg {
-    width: 57px;
-    height: 54px;
-    background: url("../svg/extintor_preto.svg")
-}
-  
-.servicos__pasta__svg {
-    width: 57px;
-    height: 53px;
-    background: url("../svg/pasta.svg")
-}
-
-@media screen and (min-width: 768px) {
-    .servicos {
-        height: 460px;
-        align-items: center;
-        color: rgba(79,76,76,1);
-    }
-    
-    .servicos__title {
-        text-align: center;
-    }
-    
-    .servicos__content{
-        width: 40%;
-    }
-    
-    .servicos__content__text {
-        width: 199px;
-        left: 93px;
-        text-align: left;
-    }
-      
-    .servicos__instalacao {
-        text-align: center;
+@media (min-width: 768px) {
+    .servicos__lista {
+        grid-template-columns: repeat(4, 1fr);
     }
 
-    .servicos__instalacao__content {
-        width: auto;
-        flex-direction: row;
-        flex-wrap: wrap;
+    .servicos__lista--projetos {
+        grid-template-columns: auto;
         justify-content: center;
     }
 
+    .servicos__lista:not(.servicos__lista--projetos) .servicos__item {
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 1.25rem;
+        padding: 2rem 1rem;
+        text-align: center;
+    }
+
+    .servicos__icone {
+        width: 3.5rem;
+        height: 3.5rem;
+    }
+}
+
+.servicos__acao {
+    margin-top: 3rem;
+    text-align: center;
 }
